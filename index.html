@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALEX // Gestão de Estudos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="sidebar-cadastro">
+            <div class="logo">ALEX<span>.</span></div>
+            
+            <div class="form-container">
+                <h3>Painel de Controle</h3>
+                <form id="form-cadastro">
+                    <div class="field">
+                        <label>Disciplina</label>
+                        <input type="text" id="nome-materia" placeholder="Ex: Web Development" required>
+                    </div>
+                    <div class="field">
+                        <label>Nome do Professor</label>
+                        <input type="text" id="nome-professor" placeholder="Ex: Rodrigo" required>
+                    </div>
+                    <div class="row">
+                        <div class="field">
+                            <label>Carga Horária</label>
+                            <input type="number" id="total-horas" placeholder="250" required>
+                        </div>
+                        <div class="field">
+                            <label>Horas feitas</label>
+                            <input type="number" id="horas-lidas" placeholder="50" required>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label>Áreas</label>
+                        <select id="area-conhecimento" required>
+                            <option value="" disabled selected>Escolha uma...</option>
+                            <option value="Exatas">Exatas</option>
+                            <option value="Humanas">Humanas</option>
+                            <option value="Biológicas">Biológicas</option>
+                            <option value="Tecnologia">Tecnologia</option>
+                        </select>
+                    </div>
+                    <button type="submit" id="btn-cadastrar">Finalizar Registro</button>
+                </form>
+            </div>
+            
+            <div class="user-footer">Alexssandro Meigre Guimarães // 4866957</div>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-header">
+                <div class="stats-box-novo">
+                    <p id="resumo-frase">Calculando...</p>
+                    <div class="barra-geral-bg">
+                        <div id="barra-geral-fill" class="barra-geral-fill"></div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="section-header">
+                <h2 class="section-title">REGISTROS DAS DISCIPLINAS</h2>
+                <input type="text" id="filtro-busca" placeholder="Procurar por nome...">
+            </div>
+
+            <div id="container-grid" class="cards-grid"></div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
